@@ -1,0 +1,25 @@
+FUTURE DEFORMATION RISK ANALYSIS
+============================================================
+
+Total predictions: 157255
+
+RISK DISTRIBUTION
+------------------------------------------------------------
+LOW: 60627 (38.55%)
+MODERATE: 37061 (23.57%)
+HIGH: 36608 (23.28%)
+CRITICAL: 22959 (14.60%)
+
+RISK THRESHOLDS
+------------------------------------------------------------
+LOW      : deformation > -0.02
+MODERATE : -0.05 to -0.02
+HIGH     : -0.10 to -0.05
+CRITICAL : <= -0.10
+
+PREDICTED DEFORMATION STATISTICS
+------------------------------------------------------------
+Mean   : -0.045011
+Std    : 0.078281
+Minimum: -0.509070
+Maximum: 0.169498

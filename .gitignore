@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Large datasets
+dataset/
+*.csv
+*.tif
+*.tiff
+*.mat
+
+# ML models
+*.json
+*.pkl
+*.joblib
+
+# Generated plots
+dataset/*/EDA_plots/
+dataset/*/model_validation/
+dataset/*/predictions/
+
+# IDE
+.vscode/
+.idea/
